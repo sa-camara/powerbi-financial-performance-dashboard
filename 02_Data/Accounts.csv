@@ -1,0 +1,13 @@
+﻿AccountKey,AccountNumber,AccountName,AccountCategory,PnLCategory,ReportingSign
+4000,4000,Product Revenue,Revenue,Revenue,1
+4010,4010,Service Revenue,Revenue,Revenue,1
+5000,5000,Raw Materials,Expense,COGS,-1
+5010,5010,Direct Production Labor,Expense,COGS,-1
+5020,5020,Other Direct Production Costs,Expense,COGS,-1
+6000,6000,Indirect Personnel,Expense,Personnel,-1
+6100,6100,Travel & Mobility,Expense,Operating Expenses,-1
+6200,6200,Marketing & Sales Expenses,Expense,Operating Expenses,-1
+6300,6300,IT & Administration,Expense,Operating Expenses,-1
+6400,6400,Facility & Utilities,Expense,Operating Expenses,-1
+7000,7000,Depreciation & Amortization,Expense,Depreciation,-1
+8000,8000,Interest & Financial Result,Expense,Finance,-1

@@ -1,0 +1,11 @@
+﻿CostCenterKey,CostCenterCode,CostCenterName,CostCenterCategory,BusinessUnitKey
+101,CC-100,Production North,Production,1
+102,CC-110,Production South,Production,1
+201,CC-200,Domestic Sales,Sales,2
+202,CC-210,International Sales,Sales,2
+301,CC-300,Product Development,Research & Development,3
+302,CC-310,Quality & Testing,Research & Development,3
+401,CC-400,Warehouse,Logistics,4
+402,CC-410,Transport,Logistics,4
+501,CC-500,Finance & HR,Administration,5
+502,CC-510,IT & General Services,Administration,5

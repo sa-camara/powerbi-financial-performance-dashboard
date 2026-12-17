@@ -1,0 +1,15 @@
+{
+  "period_start": "2025-01-01",
+  "period_end": "2026-12-01",
+  "fact_rows_each": 2784,
+  "dimension_rows": {
+    "Calendar": 24,
+    "CostCenters": 10,
+    "BusinessUnits": 5,
+    "Accounts": 12
+  },
+  "unique_fact_grains_actuals": 2784,
+  "duplicate_grain_rows_actuals": 0,
+  "orphan_cost_center_keys": 0,
+  "orphan_account_keys": 0
+}
